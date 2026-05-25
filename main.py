@@ -20,6 +20,11 @@ def open_browser():
     webbrowser.open("http://127.0.0.1:8000")
 
 if __name__ == "__main__":
+    try:
+        sys.stdout.reconfigure(encoding='utf-8')
+    except AttributeError:
+        pass  # sys.stdout might not support reconfigure in some environments
+        
     print("╔══════════════════════════════════════════════════╗")
     print("║   HYBRID SHIELD — Secure Encryption System      ║")
     print("║   Opening dashboard at http://127.0.0.1:8000     ║")
